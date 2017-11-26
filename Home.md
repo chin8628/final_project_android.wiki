@@ -24,13 +24,13 @@
 
 แอพได้ใช้งาน Graph API ของเฟสบุ้ค แต่เพื่อความสะดวกต่าง ๆ จึงได้พัฒนาเซิร์ฟเวอร์แยกขึ้นมาอีกตัวสำหรับทำหน้าที่เป็น **ผู้ส่งต่อ** ข้อมูลจาก Graph API โดยเซิร์ฟเวอร์ถูกติดตั้งไว้บนเซิร์ฟเวอร์ส่วนตัวซึ่งอยู่บน Digital ocean โดยใช้ Flask พัฒนาขึ้น
 
-**URL: ** http://www.cloudian.in.th/bnk48
+**URL:** http://www.cloudian.in.th/bnk48
 
 #### ร้องขอข้อมูลโพสต์เฉพาะสมาชิก
 
-**Parameter: ** GET /<member_name>
+**Parameter:** GET /<member_name>
 
-**Response: **
+**Response:**
 
 ![](https://raw.githubusercontent.com/chin8628/final_project_android/master/screenshot/feed-example.png)
 
@@ -42,7 +42,7 @@
 
 #### ร้องขอข้อมูลโพสต์ชุดถัดไป (เรียกได้ทีละ 25 โพสต์)
 
-**Parameter: ** Get /next/<base64_next_paging_url>
+**Parameter:** Get /next/<base64_next_paging_url>
 
 **Response:**
 
@@ -58,8 +58,11 @@
 
 ## Download App
 
-**APK Link: ** https://drive.google.com/open?id=11zEly-3GSRt4Gg2tnYTw5KTOJ7T6k581
+**APK Link:** https://drive.google.com/open?id=11zEly-3GSRt4Gg2tnYTw5KTOJ7T6k581
 
-**Play store link: ** https://play.google.com/store/apps/details?id=kmitl.fina.boonyarith58070077.bnk48feed
+**Play store link:** https://play.google.com/store/apps/details?id=kmitl.fina.boonyarith58070077.bnk48feed
 
 แอพพลิเคชันใน Play store เป็นไฟล์ที่ยังไม่อัพเดต เนื่องจากมีปัญหาเรื่องลิขสิทธิ์ที่ทาง Play store เข้าใจผิดว่าภาพของ BNK48 เป็นภาพที่ผิดกฏ ได้ส่งเมล์ติดต่อทาง Google เรียบร้อยแล้ว กำลังรอคำตอบครับ
+
+## Video
+Not done yet

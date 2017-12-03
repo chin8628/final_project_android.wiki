@@ -174,4 +174,4 @@
 แอพพลิเคชันใน Play store เป็นไฟล์ที่ยังไม่อัพเดต เนื่องจากมีปัญหาเรื่องลิขสิทธิ์ที่ทาง Play store เข้าใจผิดว่าภาพของ BNK48 เป็นภาพที่ผิดกฏ ได้ส่งเมล์ติดต่อทาง Google เรียบร้อยแล้ว กำลังรอคำตอบครับ
 
 ## Video
-Not done yet
+[https://youtu.be/Mn7TaiKSXoQ](https://youtu.be/Mn7TaiKSXoQ)
